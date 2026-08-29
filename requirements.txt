@@ -1,0 +1,14 @@
+torch
+torchvision
+pandas
+numpy
+matplotlib
+pillow
+scikit-learn
+nltk
+kaggle
+gradio
+fastapi
+uvicorn[standard]
+python-multipart
+huggingface_hub
